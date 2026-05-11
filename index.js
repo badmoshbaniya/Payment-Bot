@@ -97,8 +97,9 @@ Actions:
 4. unclear
 
 Rules:
-- If user asks balance, pending, due => check_balance
-- If user asks all pending => show_pending
+Rules:
+- If user asks "kitna bacha hai", "kitna baaki hai", "payment bacha", "balance bata", "due bata", "remaining", "outstanding" for one company => check_balance
+- If user asks all pending, pending list, sabka due, all outstanding => show_pending
 - If user mentions payment received => add_or_update_payment
 - If information missing => unclear
 - Understand incomplete Hinglish sentences
